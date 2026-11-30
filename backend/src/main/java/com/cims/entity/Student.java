@@ -31,7 +31,7 @@ public class Student extends BaseEntity {
     @Column(nullable = false, length = 100)
     private String department;
 
-    /** CGPA on a 10-point scale. */
+    /** GPA on a 4-point scale. */
     @Column(nullable = false, precision = 4, scale = 2)
     private BigDecimal gpa;
 

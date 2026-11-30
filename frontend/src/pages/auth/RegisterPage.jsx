@@ -78,8 +78,8 @@ export default function RegisterPage() {
           <FormField label="Mobile number" required error={errors.phone} hint="10–15 digits, e.g. 9876543210">
             {(p) => <Input {...p} type="tel" inputMode="tel" autoComplete="tel" placeholder="9876543210" value={form.phone} onChange={update('phone')} />}
           </FormField>
-          <FormField label="CGPA (out of 10)" required error={errors.gpa}>
-            {(p) => <Input {...p} type="number" inputMode="decimal" min="0" max="10" step="0.01" placeholder="8.25" value={form.gpa} onChange={update('gpa')} />}
+          <FormField label="GPA (out of 4)" required error={errors.gpa}>
+            {(p) => <Input {...p} type="number" inputMode="decimal" min="0" max="4" step="0.01" placeholder="3.25" value={form.gpa} onChange={update('gpa')} />}
           </FormField>
           <FormField label="Department" required error={errors.department} className="sm:col-span-2">
             {(p) => (

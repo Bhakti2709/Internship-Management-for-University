@@ -30,7 +30,7 @@ export function validatePhone(value) {
 export function validateGpa(value) {
   if (value === '' || value === null || value === undefined) return 'GPA is required.';
   const n = Number(value);
-  if (Number.isNaN(n) || n < 0 || n > 10) return 'GPA must be between 0 and 10.';
+  if (Number.isNaN(n) || n < 0 || n > 4) return 'GPA must be between 0 and 4.';
   if (!/^\d{1,2}(\.\d{1,2})?$/.test(String(value))) return 'GPA can have at most 2 decimal places.';
   return null;
 }

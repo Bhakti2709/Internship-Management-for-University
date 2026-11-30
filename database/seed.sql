@@ -22,7 +22,7 @@
 -- Companies and people are fictional. No login history is inserted: login
 -- trends in the reports only show real logins.
 -- =====================================================================
-
+USE cims;
 SET NAMES utf8mb4;
 SET @now   = UTC_TIMESTAMP(6);
 SET @today = CURDATE();
@@ -58,16 +58,16 @@ INSERT INTO faculty (id, user_id, name, department, designation, phone, created_
  (3, 4, 'Dr. Anita Kulkarni',  'Mechanical Engineering', 'Professor',           '9822001103', @now - INTERVAL 185 DAY, @now - INTERVAL 185 DAY);
 
 INSERT INTO students (id, user_id, student_name, phone, department, gpa, resume_path, resume_original_name, resume_uploaded_at, created_at, updated_at) VALUES
- (1,  5,  'Aarav Patil',     '9876500001', 'Computer Engineering',                      8.72, @resume, 'sample-resume.pdf', @now - INTERVAL 160 DAY, @now - INTERVAL 170 DAY, @now - INTERVAL 160 DAY),
- (2,  6,  'Sneha Joshi',     '9876500002', 'Information Technology',                    9.10, @resume, 'sample-resume.pdf', @now - INTERVAL 160 DAY, @now - INTERVAL 168 DAY, @now - INTERVAL 160 DAY),
- (3,  7,  'Rohan Kale',      '9876500003', 'Computer Engineering',                      7.85, @resume, 'sample-resume.pdf', @now - INTERVAL 158 DAY, @now - INTERVAL 165 DAY, @now - INTERVAL 158 DAY),
- (4,  8,  'Isha More',       '9876500004', 'Artificial Intelligence and Data Science',  8.95, @resume, 'sample-resume.pdf', @now - INTERVAL 140 DAY, @now - INTERVAL 150 DAY, @now - INTERVAL 140 DAY),
- (5,  9,  'Vikram Shinde',   '9876500005', 'Information Technology',                    7.40, @resume, 'sample-resume.pdf', @now - INTERVAL 140 DAY, @now - INTERVAL 148 DAY, @now - INTERVAL 140 DAY),
- (6,  10, 'Pooja Gaikwad',   '9876500006', 'Mechanical Engineering',                    8.10, @resume, 'sample-resume.pdf', @now - INTERVAL 50 DAY,  @now - INTERVAL 60 DAY,  @now - INTERVAL 50 DAY),
- (7,  11, 'Aditya Jadhav',   '9876500007', 'Mechanical Engineering',                    7.20, @resume, 'sample-resume.pdf', @now - INTERVAL 45 DAY,  @now - INTERVAL 55 DAY,  @now - INTERVAL 45 DAY),
- (8,  12, 'Neha Pawar',      '9876500008', 'Electronics and Telecommunication',         8.55, @resume, 'sample-resume.pdf', @now - INTERVAL 25 DAY,  @now - INTERVAL 30 DAY,  @now - INTERVAL 25 DAY),
- (9,  13, 'Omkar Deshpande', '9876500009', 'Computer Engineering',                      6.90, @resume, 'sample-resume.pdf', @now - INTERVAL 15 DAY,  @now - INTERVAL 20 DAY,  @now - INTERVAL 15 DAY),
- (10, 14, 'Kavya Nair',      '9876500010', 'Civil Engineering',                         8.30, NULL,    NULL,                NULL,                    @now - INTERVAL 3 DAY,   @now - INTERVAL 3 DAY);
+ (1,  5,  'Aarav Patil',     '9876500001', 'Computer Engineering',                      3.49, @resume, 'sample-resume.pdf', @now - INTERVAL 160 DAY, @now - INTERVAL 170 DAY, @now - INTERVAL 160 DAY),
+ (2,  6,  'Sneha Joshi',     '9876500002', 'Information Technology',                    3.10, @resume, 'sample-resume.pdf', @now - INTERVAL 160 DAY, @now - INTERVAL 168 DAY, @now - INTERVAL 160 DAY),
+ (3,  7,  'Rohan Kale',      '9876500003', 'Computer Engineering',                      3.14, @resume, 'sample-resume.pdf', @now - INTERVAL 158 DAY, @now - INTERVAL 165 DAY, @now - INTERVAL 158 DAY),
+ (4,  8,  'Isha More',       '9876500004', 'Artificial Intelligence and Data Science',  3.95, @resume, 'sample-resume.pdf', @now - INTERVAL 140 DAY, @now - INTERVAL 150 DAY, @now - INTERVAL 140 DAY),
+ (5,  9,  'Vikram Shinde',   '9876500005', 'Information Technology',                    3.40, @resume, 'sample-resume.pdf', @now - INTERVAL 140 DAY, @now - INTERVAL 148 DAY, @now - INTERVAL 140 DAY),
+ (6,  10, 'Pooja Gaikwad',   '9876500006', 'Mechanical Engineering',                    3.10, @resume, 'sample-resume.pdf', @now - INTERVAL 50 DAY,  @now - INTERVAL 60 DAY,  @now - INTERVAL 50 DAY),
+ (7,  11, 'Aditya Jadhav',   '9876500007', 'Mechanical Engineering',                    3.20, @resume, 'sample-resume.pdf', @now - INTERVAL 45 DAY,  @now - INTERVAL 55 DAY,  @now - INTERVAL 45 DAY),
+ (8,  12, 'Neha Pawar',      '9876500008', 'Electronics and Telecommunication',         3.55, @resume, 'sample-resume.pdf', @now - INTERVAL 25 DAY,  @now - INTERVAL 30 DAY,  @now - INTERVAL 25 DAY),
+ (9,  13, 'Omkar Deshpande', '9876500009', 'Computer Engineering',                      3.76, @resume, 'sample-resume.pdf', @now - INTERVAL 15 DAY,  @now - INTERVAL 20 DAY,  @now - INTERVAL 15 DAY),
+ (10, 14, 'Kavya Nair',      '9876500010', 'Civil Engineering',                         3.30, NULL,    NULL,                NULL,                    @now - INTERVAL 3 DAY,   @now - INTERVAL 3 DAY);
 
 -- ---------------------------------------------------------------------
 -- Companies (fictional). Registration numbers use the CIN / LLPIN format.

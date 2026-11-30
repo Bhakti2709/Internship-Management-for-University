@@ -29,8 +29,8 @@ public record AdminStudentRequest(
         @NotBlank(message = "Department is required.")
         @Size(max = 100, message = "Department must be at most 100 characters.") String department,
         @NotNull(message = "GPA is required.")
-        @DecimalMin(value = "0.0", message = "GPA must be between 0 and 10.")
-        @DecimalMax(value = "10.0", message = "GPA must be between 0 and 10.")
+        @DecimalMin(value = "0.0", message = "GPA must be between 0 and 4.")
+        @DecimalMax(value = "4.0", message = "GPA must be between 0 and 4.")
         @Digits(integer = 2, fraction = 2, message = "GPA can have at most 2 decimal places.") BigDecimal gpa) {
 
     /** Surrounding whitespace (e.g. from copy-paste) is removed before validation. */

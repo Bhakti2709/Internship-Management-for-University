@@ -83,8 +83,8 @@ function StudentProfileContent({ profile, setData }) {
                   {(p) => (<><Input {...p} list="profile-departments" value={form.department} onChange={set('department')} />
                     <datalist id="profile-departments">{DEPARTMENT_SUGGESTIONS.map((d) => <option key={d} value={d} />)}</datalist></>)}
                 </FormField>
-                <FormField label="CGPA (out of 10)" required error={errors.gpa}>
-                  {(p) => <Input {...p} type="number" min="0" max="10" step="0.01" value={form.gpa} onChange={set('gpa')} />}
+                <FormField label="GPA (out of 4)" required error={errors.gpa}>
+                  {(p) => <Input {...p} type="number" min="0" max="4" step="0.01" value={form.gpa} onChange={set('gpa')} />}
                 </FormField>
                 <div className="sm:col-span-2"><Button type="submit" icon={Save} loading={saving}>Save changes</Button></div>
               </form>

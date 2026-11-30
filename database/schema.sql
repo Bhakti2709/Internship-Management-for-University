@@ -74,7 +74,7 @@ CREATE TABLE IF NOT EXISTS students (
     PRIMARY KEY (id),
     CONSTRAINT uk_students_user UNIQUE (user_id),
     CONSTRAINT fk_students_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE RESTRICT,
-    CONSTRAINT chk_students_gpa CHECK (gpa >= 0 AND gpa <= 10),
+    CONSTRAINT chk_students_gpa CHECK (gpa >= 0 AND gpa <= 4),
     INDEX idx_students_department (department),
     INDEX idx_students_name (student_name)
 ) ENGINE = InnoDB DEFAULT CHARSET = utf8mb4 COLLATE = utf8mb4_unicode_ci;

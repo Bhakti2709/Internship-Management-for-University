@@ -75,7 +75,7 @@ function StudentFormModal({ student, onClose }) {
           </FormField>
         )}
         <FormField label="Phone" required error={errors.phone}>{(p) => <Input {...p} type="tel" value={form.phone} onChange={set('phone')} />}</FormField>
-        <FormField label="CGPA" required error={errors.gpa}>{(p) => <Input {...p} type="number" min="0" max="10" step="0.01" value={form.gpa} onChange={set('gpa')} />}</FormField>
+        <FormField label="GPA" required error={errors.gpa}>{(p) => <Input {...p} type="number" min="0" max="4" step="0.01" value={form.gpa} onChange={set('gpa')} />}</FormField>
         <FormField label="Department" required error={errors.department} className="sm:col-span-2">
           {(p) => (<><Input {...p} list="admin-departments" value={form.department} onChange={set('department')} />
             <datalist id="admin-departments">{DEPARTMENT_SUGGESTIONS.map((d) => <option key={d} value={d} />)}</datalist></>)}
@@ -94,7 +94,7 @@ function StudentDetailsModal({ id, onClose }) {
         <div className="space-y-5">
           <DescriptionList items={[
             { label: 'Name', value: data.name }, { label: 'E-mail', value: data.email }, { label: 'Phone', value: data.phone },
-            { label: 'Department', value: data.department }, { label: 'CGPA', value: data.gpa },
+            { label: 'Department', value: data.department }, { label: 'GPA', value: data.gpa },
             { label: 'Account', value: <Badge tone={data.active ? 'green' : 'red'}>{data.active ? 'Active' : 'Inactive'}</Badge> },
             { label: 'E-mail verification', value: <Badge tone={data.verified ? 'green' : 'amber'}>{data.verified ? 'Verified' : 'Not verified'}</Badge> },
             { label: 'Profile completion', value: `${data.profileCompletion}%` },
@@ -168,7 +168,7 @@ export default function AdminStudentsPage() {
                    columns={[
                      { key: 'name', header: 'Student', render: (s) => (<div><p className="font-medium text-slate-900">{s.name}</p><p className="text-xs text-slate-500">{s.email}</p></div>) },
                      { key: 'department', header: 'Department', render: (s) => <span className="text-sm">{s.department}</span> },
-                     { key: 'gpa', header: 'CGPA', className: 'tabular' },
+                     { key: 'gpa', header: 'GPA', className: 'tabular' },
                      { key: 'resume', header: 'Resume', render: (s) => <Badge tone={s.hasResume ? 'green' : 'amber'}>{s.hasResume ? 'Uploaded' : 'Missing'}</Badge> },
                      { key: 'status', header: 'Account', render: (s) => (
                        <div className="flex flex-col items-start gap-1">
