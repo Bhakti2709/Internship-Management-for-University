@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/cover.png" width="100%" alt="CIMS: one portal for the whole internship journey"></p>
+<p align="center"><img src="docs/screenshots/admin-dashboard.png" width="100%" alt="CIMS admin dashboard: students, faculty, companies, internships, applications by status and per month, and approvals waiting"></p>
 
 <p align="center"><img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring_Boot"> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub_Actions"></p>
 
